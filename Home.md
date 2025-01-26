@@ -141,6 +141,13 @@ starim te tako otkriti prepisivanje između godina).
 
 ### Primjeri korištenja REST API-ja:
 
+> ### Napomena
+> Sva studentska rješenja, uključujući nova i stara, potrebno je organizirati u direktorije na sljedeći način: `root/student1`, `root/student2`, ...
+> 
+> Studentskih rješenja, novih i starih, može biti proizvoljan broj, a predložaka (`whitelist` tip resursa) može biti samo jedan.
+> 
+> Predložak mora biti organiziran na način da nema poddirektorije, te ga je najbolje predati da izgleda kao rješenje samo jednog studenta (`root/template`).
+
 ```bash
     curl --location 'http://localhost:8080/run' \
     --header 'Content-Type: application/json' \
@@ -178,3 +185,4 @@ uploadati na [JPlag Report Viewer](https://jplag.github.io/JPlag/) kako bi se re
 2. Ugradnja JPlag Report Viewera u frontend aplikaciju kako bi se rezultati detekcije plagijata mogli pregledati unutar aplikacije bez potrebe
 za odlazak na drugu stranicu.
 3. Izlaganje više mogućnosti JPlaga putem REST API-ja. (npr. mogućnost definiranja drugačijeg algoritma grupiranja sličnih rješenja)
+
